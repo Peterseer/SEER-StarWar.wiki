@@ -4,7 +4,6 @@
 下载链接→
 https://github.com/azurlane-doujin/AzurLaneSpineCharacterDecoder/releases/tag/1.2
 https://github.com/Perfare/AssetStudio/releases/tag/v0.15.0
-
 根据项目操作先将AzurLanSpineDecoder解压出来。
 
 ## AssetStudio解压：
